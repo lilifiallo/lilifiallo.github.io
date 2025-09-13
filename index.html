@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lili Fiallo - Visual Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Lili Fiallo</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="hero">
+                <h1>Lili Fiallo</h1>
+                <p>Argentine visual artist exploring the intersection of traditional painting and digital art through immersive visual experiences rooted in Latin American heritage.</p>
+            </section>
+
+            <section class="gallery-preview">
+                <div class="gallery-grid" id="featured-works"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/gallery.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const [paintingsResponse, videosResponse] = await Promise.all([
+                    fetch('data/paintings.json'),
+                    fetch('data/videos.json')
+                ]);
+
+                const paintings = await paintingsResponse.json();
+                const videos = await videosResponse.json();
+                
+                const featuredWorks = [...paintings.slice(0, 2), ...videos.slice(0, 2)];
+                
+                const featuredGrid = document.getElementById('featured-works');
+                featuredGrid.innerHTML = '';
+
+                featuredWorks.forEach(item => {
+                    const artworkElement = document.createElement('div');
+                    artworkElement.className = 'artwork-item';
+                    artworkElement.dataset.id = item.id;
+
+                    let mediaElement;
+                    if (item.video) {
+                        mediaElement = `
+                            <video poster="${item.poster}" muted>
+                                <source src="${item.video}" type="video/mp4">
+                            </video>
+                        `;
+                    } else {
+                        mediaElement = `<img src="${item.thumbnail || item.image}" alt="${item.title}">`;
+                    }
+
+                    artworkElement.innerHTML = `
+                        ${mediaElement}
+                        <div class="artwork-info">
+                            <h3>${item.title}</h3>
+                            <p>${item.year}${item.medium ? ` • ${item.medium}` : ''}${item.dimensions ? ` • ${item.dimensions}` : ''}</p>
+                        </div>
+                    `;
+
+                    featuredGrid.appendChild(artworkElement);
+                });
+            } catch (error) {
+                console.error('Error loading featured works:', error);
+            }
+        });
+    </script>
+</body>
+</html>

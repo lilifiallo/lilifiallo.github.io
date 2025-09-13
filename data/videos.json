@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Lo que Thays no vio - Video Documentation",
+    "year": "2006",
+    "duration": "30s",
+    "video": "assets/videos/thays_video_compressed.mp4",
+    "poster": "assets/images/thays_video_poster.jpg",
+    "description": "A video documentation piece that complements the 'Lo que Thays no vio' series, exploring the temporal dimension of unseen moments and hidden narratives through moving images.",
+    "seriesId": 1,
+    "seriesOrder": 4
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Lo que Thays no vio I",
+    "year": "2005",
+    "medium": "Mixed media on canvas",
+    "dimensions": "100 x 100 cm",
+    "image": "assets/images/thays1_large.jpg",
+    "thumbnail": "assets/images/thays1_thumb.jpg",
+    "description": "The first work in this introspective series, capturing the essence of hidden perspectives. This piece explores the tension between what we see and what remains invisible, using layered textures and subtle color variations to reveal the unseen.",
+    "seriesId": 1,
+    "seriesOrder": 1
+  },
+  {
+    "id": 2,
+    "title": "Lo que Thays no vio II", 
+    "year": "2005",
+    "medium": "Oil and mixed media on canvas",
+    "dimensions": "75 x 100 cm",
+    "image": "assets/images/thays2_large.jpg",
+    "thumbnail": "assets/images/thays2_thumb.jpg",
+    "description": "Continuing the exploration of invisible spaces and overlooked moments, this vertical composition delves deeper into the psychology of perception. The painting questions what lies beyond our immediate vision and understanding.",
+    "seriesId": 1,
+    "seriesOrder": 2
+  },
+  {
+    "id": 3,
+    "title": "Lo que Thays no vio III",
+    "year": "2006",
+    "medium": "Acrylic and digital intervention on canvas",
+    "dimensions": "120 x 68 cm",
+    "image": "assets/images/thays3_large.jpg",
+    "thumbnail": "assets/images/thays3_thumb.jpg",
+    "description": "The culminating piece of the series, where hidden narratives emerge and the unseen becomes visible through artistic interpretation. This work bridges traditional painting with contemporary digital elements, representing the evolution of perception in the modern age.",
+    "seriesId": 1,
+    "seriesOrder": 3
+  }
+]
