@@ -190,18 +190,34 @@ class SeriesGallery {
     artworkElement.dataset.type = item.video ? 'video' : 'painting';
 
     let mediaElement;
+    let videoIndicators = '';
+    
     if (item.video) {
       mediaElement = `
         <video poster="${item.poster}" muted>
           <source src="${item.video}" type="video/mp4">
         </video>
       `;
+      
+      videoIndicators = `
+        <div class="video-indicators">
+          <div class="play-button">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+          <div class="duration-badge">${item.duration || ''}</div>
+        </div>
+      `;
     } else {
       mediaElement = `<img src="${item.thumbnail || item.image}" alt="${item.title}">`;
     }
 
     artworkElement.innerHTML = `
-      ${mediaElement}
+      <div class="media-container">
+        ${mediaElement}
+        ${videoIndicators}
+      </div>
       <div class="artwork-info">
         <h3>${item.title}</h3>
         <p>${item.year}${item.medium ? ` • ${item.medium}` : ''}${item.dimensions ? ` • ${item.dimensions}` : ''}</p>

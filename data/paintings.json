@@ -34,5 +34,77 @@
     "description": "The culminating piece of the series, where hidden narratives emerge and the unseen becomes visible through artistic interpretation. This work bridges traditional painting with contemporary digital elements, representing the evolution of perception in the modern age.",
     "seriesId": 1,
     "seriesOrder": 3
+  },
+  {
+    "id": 4,
+    "title": "Stochastic Dialogues I",
+    "year": "2024",
+    "medium": "Mixed media installation with neon and drawing",
+    "dimensions": "Variable dimensions",
+    "image": "assets/images/artista1_large.jpg",
+    "thumbnail": "assets/images/artista1_thumb.jpg",
+    "description": "An installation piece exploring the intersection of human creativity and artificial intelligence. The work features a neon element alongside traditional drawing, questioning the boundaries between authentic artistic expression and algorithmic generation.",
+    "seriesId": 2,
+    "seriesOrder": 1
+  },
+  {
+    "id": 5,
+    "title": "Digital Gallery Reflection",
+    "year": "2024",
+    "medium": "Digital prints and video installation",
+    "dimensions": "Multiple screens",
+    "image": "assets/images/artista2_large.jpg",
+    "thumbnail": "assets/images/artista2_thumb.jpg",
+    "description": "A contemplation on how art is experienced in digital spaces, this piece shows a viewer engaging with AI-generated or digitally manipulated artworks, raising questions about authenticity and the role of technology in artistic consumption.",
+    "seriesId": 2,
+    "seriesOrder": 2
+  },
+  {
+    "id": 6,
+    "title": "ANEXO - Triptych Installation",
+    "year": "2024",
+    "medium": "Mixed media on panel",
+    "dimensions": "300 x 200 cm (triptych)",
+    "image": "assets/images/artista3_large.jpg",
+    "thumbnail": "assets/images/artista3_thumb.jpg",
+    "description": "A large-scale triptych installation exploring the concept of artistic appendices or annexes - works that exist in dialogue with AI-generated content, questioning what constitutes original versus derivative artistic expression.",
+    "seriesId": 2,
+    "seriesOrder": 3
+  },
+  {
+    "id": 7,
+    "title": "Stochastic Parrots - Detail I",
+    "year": "2024",
+    "medium": "Graphite and digital elements on paper",
+    "dimensions": "100 x 70 cm",
+    "image": "assets/images/artista4_large.jpg",
+    "thumbnail": "assets/images/artista4_thumb.jpg",
+    "description": "Part of a series inspired by Emily Bender's concept of 'stochastic parrots', this work examines how AI systems reformulate existing human creations with statistical probability, creating new combinations that appear original but are fundamentally recombinations.",
+    "seriesId": 2,
+    "seriesOrder": 4
+  },
+  {
+    "id": 8,
+    "title": "Stochastic Parrots - Detail II",
+    "year": "2024",
+    "medium": "Graphite and digital elements on paper",
+    "dimensions": "100 x 70 cm",
+    "image": "assets/images/artista5_large.jpg",
+    "thumbnail": "assets/images/artista5_thumb.jpg",
+    "description": "Continuing the exploration of AI's relationship to human creativity, this piece visualizes the process of algorithmic reinterpretation, where familiar forms and symbols are rearranged in ways that suggest new meaning while remaining rooted in existing cultural references.",
+    "seriesId": 2,
+    "seriesOrder": 5
+  },
+  {
+    "id": 9,
+    "title": "Stochastic Parrots - Detail III",
+    "year": "2024",
+    "medium": "Graphite and digital elements on paper",
+    "dimensions": "100 x 70 cm",
+    "image": "assets/images/artista6_large.jpg",
+    "thumbnail": "assets/images/artista6_thumb.jpg",
+    "description": "The final piece in this subseries, examining the tension between human intentionality and algorithmic pattern recognition. The work questions whether AI-assisted art represents genuine collaboration or merely sophisticated mimicry of human creative processes.",
+    "seriesId": 2,
+    "seriesOrder": 6
   }
 ]

@@ -6,5 +6,13 @@
     "year": "2025",
     "color": "#2E8B57",
     "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Y si no fuera más que una artista estocástica / What if I Were Just a Stochastic Artist",
+    "description": "A reflection on the relationship between human creativity and technology, exploring how artificial intelligence can be used as a tool to reinterpret and generate new works from previous creations. The series draws inspiration from Emily Bender's concept of 'stochastic parrots,' examining how AI reformulates with statistical probability what has already been created by humans.",
+    "year": "2024",
+    "color": "#8B4A9C",
+    "featured": true
   }
 ]
