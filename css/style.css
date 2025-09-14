@@ -283,6 +283,13 @@ main {
   object-fit: contain;
 }
 
+.modal iframe {
+  width: 90vw;
+  height: 50.6vw; /* 16:9 aspect ratio */
+  max-width: 1200px;
+  max-height: 675px; /* 16:9 aspect ratio for max-width */
+}
+
 .modal-info {
   color: white;
   margin-top: 20px;

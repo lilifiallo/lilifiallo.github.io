@@ -134,13 +134,16 @@ class SeriesGallery {
       seriesGroups[seriesId].push(video);
     });
 
-    // Render each series section
+    // Render each series section with only the first item (representative)
     Object.keys(seriesGroups).forEach(seriesId => {
       const items = seriesGroups[seriesId];
       const series = this.series.find(s => s.id === parseInt(seriesId));
       
       if (series) {
-        this.renderSeriesSection(container, series, items);
+        // Sort items by seriesOrder and show only the first one
+        const sortedItems = items.sort((a, b) => (a.seriesOrder || 0) - (b.seriesOrder || 0));
+        const representativeItem = [sortedItems[0]]; // Show only first item
+        this.renderSeriesSection(container, series, representativeItem);
       }
     });
   }
@@ -276,11 +279,23 @@ class SeriesGallery {
     const modalSeriesInfo = this.modal.querySelector('.modal-series-info');
 
     if (item.video) {
-      modalMedia.innerHTML = `
-        <video controls autoplay>
-          <source src="${item.video}" type="video/mp4">
-        </video>
-      `;
+      if (this.isYouTubeUrl(item.video)) {
+        const videoId = this.extractYouTubeId(item.video);
+        modalMedia.innerHTML = `
+          <iframe 
+            src="https://www.youtube.com/embed/${videoId}?autoplay=1" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        `;
+      } else {
+        modalMedia.innerHTML = `
+          <video controls autoplay>
+            <source src="${item.video}" type="video/mp4">
+          </video>
+        `;
+      }
     } else {
       modalMedia.innerHTML = `<img src="${item.image}" alt="${item.title}">`;
     }
@@ -305,6 +320,16 @@ class SeriesGallery {
 
     this.modal.style.display = 'block';
     document.body.style.overflow = 'hidden';
+  }
+
+  isYouTubeUrl(url) {
+    return url.includes('youtube.com') || url.includes('youtu.be');
+  }
+
+  extractYouTubeId(url) {
+    const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+    const match = url.match(regExp);
+    return (match && match[2].length === 11) ? match[2] : null;
   }
 
   closeModal() {

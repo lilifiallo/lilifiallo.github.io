@@ -9,5 +9,16 @@
     "description": "A video documentation piece that complements the 'Lo que Thays no vio' series, exploring the temporal dimension of unseen moments and hidden narratives through moving images.",
     "seriesId": 1,
     "seriesOrder": 4
+  },
+  {
+    "id": 2,
+    "title": "Lora la Curadora",
+    "year": "2024",
+    "duration": "2m",
+    "video": "https://www.youtube.com/watch?v=lGCyBk7IEk4",
+    "poster": "assets/images/lora_curadora_poster.jpg",
+    "description": "Video generados a partir de prompts realizados por distintos artistas describiendo sus obras y siendo reinterpretados por los algoritmos.",
+    "seriesId": 2,
+    "seriesOrder": 1
   }
 ]
