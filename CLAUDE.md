@@ -93,3 +93,4 @@ The gallery automatically applies these colors when rendering series content.
 ## Artist Information
 
 The website showcases work by Lili Fiallo (Liliana Fiallo), an Argentine visual artist born in Esquel, Chubut province (1975). She studied at Universidad Nacional de Cuyo in Mendoza and has exhibited in various Argentine art institutions. Her work explores themes of identity, social conformity, and Latin American cultural narratives.
+- translate all the text and descpritions to english
