@@ -106,5 +106,77 @@
     "description": "Videos created from prompts by Mendoza artists, exploring the creative possibilities of collaboration between humans and algorithms.",
     "seriesId": 2,
     "seriesOrder": 6
+  },
+  {
+    "id": 10,
+    "title": "Aca Toy Character 1",
+    "year": "2009",
+    "medium": "Recycled paper and plastic",
+    "dimensions": "",
+    "image": "assets/images/acatoy1_large.jpg",
+    "thumbnail": "assets/images/acatoy1_thumb.jpg",
+    "description": "Character from the Toy Art series.",
+    "seriesId": 3,
+    "seriesOrder": 1
+  },
+  {
+    "id": 11,
+    "title": "Aca Toy Character 2",
+    "year": "2009",
+    "medium": "Recycled paper and plastic",
+    "dimensions": "",
+    "image": "assets/images/acatoy2_large.jpg",
+    "thumbnail": "assets/images/acatoy2_thumb.jpg",
+    "description": "Character from the Toy Art series.",
+    "seriesId": 3,
+    "seriesOrder": 2
+  },
+  {
+    "id": 12,
+    "title": "Toys in Recycled Plastic and Papier-Mâché",
+    "year": "2009",
+    "medium": "Recycled plastic and papier-mâché",
+    "dimensions": "",
+    "image": "assets/images/acatoy3_large.jpg",
+    "thumbnail": "assets/images/acatoy3_thumb.jpg",
+    "description": "Toys created from recycled materials as part of the Toy Art exhibition.",
+    "seriesId": 3,
+    "seriesOrder": 3
+  },
+  {
+    "id": 13,
+    "title": "Space Invaders and Video Game Landscapes",
+    "year": "2009",
+    "medium": "Synthetic enamel on floppy diskettes, mixed media",
+    "dimensions": "",
+    "image": "assets/images/acatoy4_large.jpg",
+    "thumbnail": "assets/images/acatoy4_thumb.jpg",
+    "description": "A Space Invaders piece made on floppy diskettes with synthetic enamel dialogues with Lili's toys placed in video game landscapes. This work recovers childhood memories linked to digital gaming and brings them to the present as an artistic gesture, where the obsolete floppy disk medium and playful aesthetics intertwine to explore contemporary technological imagery.",
+    "seriesId": 3,
+    "seriesOrder": 4
+  },
+  {
+    "id": 14,
+    "title": "Exhibition View - Diagonal Gallery",
+    "year": "2009",
+    "medium": "Installation view",
+    "dimensions": "",
+    "image": "assets/images/acatoy5_large.jpg",
+    "thumbnail": "assets/images/acatoy5_thumb.jpg",
+    "description": "Installation view at Diagonal / espacio de arte, Marcela Furlani's Workshop, where characters made from recycled paper and plastic, paintings, drawings, and altered floppy disks coexist.",
+    "seriesId": 3,
+    "seriesOrder": 5
+  },
+  {
+    "id": 15,
+    "title": "Diagonal Gallery Facade",
+    "year": "2009",
+    "medium": "Photography",
+    "dimensions": "",
+    "image": "assets/images/acatoy6_large.jpg",
+    "thumbnail": "assets/images/acatoy6_thumb.jpg",
+    "description": "Exterior view of Diagonal / espacio de arte.",
+    "seriesId": 3,
+    "seriesOrder": 6
   }
 ]

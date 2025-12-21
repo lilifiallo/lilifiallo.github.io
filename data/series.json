@@ -14,5 +14,13 @@
     "year": "2024",
     "color": "#8B4A9C",
     "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Aca Toy !!! / Here I Am !!!",
+    "description": "In 2009, Lili Fiallo presented an exhibition at Diagonal \\ espacio de arte, Marcela Furlani's Workshop, inspired by the Japanese \"toy art\" movement, where characters made from recycled paper and plastic coexist with paintings, drawings, and altered floppy disks. Within this framework, a Space Invaders piece made on floppy diskettes with synthetic enamel dialogues with Lili's toys placed in video game landscapes. This operation recovers childhood memories linked to digital gaming and brings them to the present as an artistic gesture, where the obsolete floppy disk medium and playful aesthetics intertwine to explore the persistence of technological imagery in contemporary visual culture. The exhibition proposes a space where nostalgia, recycling, and experimentation converge, resignifying materials and languages to project them as contemporary art.",
+    "year": "2009",
+    "color": "#E63946",
+    "featured": true
   }
 ]
