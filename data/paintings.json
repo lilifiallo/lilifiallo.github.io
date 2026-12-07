@@ -187,7 +187,7 @@
     "dimensions": "Variable dimensions, adaptable to the space",
     "image": "assets/images/acatoy7_large.jpg",
     "thumbnail": "assets/images/acatoy7_thumb.jpg",
-    "description": "Ephemeral mural intervention at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania. Dozens of obsolete floppy disks, each hand-painted with an original toy-art character, come together on the wall to form a large pixelated ship inspired by Space Invaders, linking contemporary art, technological memory, recycling and digital culture. Project visualization.",
+    "description": "Mural intervention presented at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania. Dozens of obsolete floppy disks, each hand-painted with an original toy-art character, come together on the wall to form a large pixelated ship inspired by Space Invaders, linking contemporary art, technological memory, recycling and digital culture. (Project visualization.)",
     "seriesId": 3,
     "seriesOrder": 7
   },
@@ -202,5 +202,29 @@
     "description": "One of the modules of Floppy Invaders. Each character grows out of the disk's own industrial design: its circular opening, perforations and geometric shapes become the starting point for a unique piece.",
     "seriesId": 3,
     "seriesOrder": 8
+  },
+  {
+    "id": 18,
+    "title": "Floppy Invaders – Opening in Prague",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy9_large.jpg",
+    "thumbnail": "assets/images/acatoy9_thumb.jpg",
+    "description": "Lili Fiallo at the opening of Floppy Invaders at the Czech Technical University in Prague, with the floppy-disk mural on the wall behind.",
+    "seriesId": 3,
+    "seriesOrder": 9
+  },
+  {
+    "id": 19,
+    "title": "Floppy Invaders – Opening in Prague II",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy10_large.jpg",
+    "thumbnail": "assets/images/acatoy10_thumb.jpg",
+    "description": "The artist with one of the hand-painted floppy disks during the opening, next to the installed mural.",
+    "seriesId": 3,
+    "seriesOrder": 10
   }
 ]
