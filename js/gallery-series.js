@@ -135,11 +135,11 @@ class SeriesGallery {
     });
 
     // Render each series section with only the first item (representative)
-    Object.keys(seriesGroups).forEach(seriesId => {
-      const items = seriesGroups[seriesId];
-      const series = this.series.find(s => s.id === parseInt(seriesId));
+    // Follow the order of data/series.json (newest series first)
+    this.series.forEach(series => {
+      const items = seriesGroups[series.id];
       
-      if (series) {
+      if (items && items.length) {
         // Sort items by seriesOrder and show only the first one
         const sortedItems = items.sort((a, b) => (a.seriesOrder || 0) - (b.seriesOrder || 0));
         const representativeItem = [sortedItems[0]]; // Show only first item

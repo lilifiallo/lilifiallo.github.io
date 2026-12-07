@@ -1,5 +1,13 @@
 [
   {
+    "id": 4,
+    "title": "Aca Toy en Praga – Floppy Invaders / Here I Am in Prague",
+    "description": "In 2026 Lili Fiallo presented Floppy Invaders at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania. The mural intervention reuses obsolete 5¼\" floppy disks, each hand-painted with an original toy-art character born from the disk's own industrial design: its circular opening, perforations and geometric shapes. Installed together on the wall, the disks form a large pixelated ship inspired by Space Invaders. The work revisits the floppy-disk pieces of Aca Toy !!! (2009) and links contemporary art, technological memory, recycling and digital culture, while building a cultural bridge between the National University of Cuyo and Prague.",
+    "year": "2026",
+    "color": "#1F6FB2",
+    "featured": true
+  },
+  {
     "id": 1,
     "title": "Lo que Thays no vio / What Thays Didn't See",
     "description": "New ways of understanding and experiencing the space we inhabit. Approaching a territory or an itinerary of the city of Mendoza and working on it from a post-photographic perspective involves unraveling the layers of meaning that overlap in the landscape, both natural and urban.",
@@ -18,8 +26,8 @@
   {
     "id": 3,
     "title": "Aca Toy !!! / Here I Am !!!",
-    "description": "In 2009, Lili Fiallo presented an exhibition at Diagonal \\ espacio de arte, Marcela Furlani's Workshop, inspired by the Japanese \"toy art\" movement, where characters made from recycled paper and plastic coexist with paintings, drawings, and altered floppy disks. Within this framework, a Space Invaders piece made on floppy diskettes with synthetic enamel dialogues with Lili's toys placed in video game landscapes. This operation recovers childhood memories linked to digital gaming and brings them to the present as an artistic gesture, where the obsolete floppy disk medium and playful aesthetics intertwine to explore the persistence of technological imagery in contemporary visual culture. The exhibition proposes a space where nostalgia, recycling, and experimentation converge, resignifying materials and languages to project them as contemporary art. In 2026 the series returns with Floppy Invaders, a mural intervention at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania, where hand-painted floppy disks form a large pixelated Space Invaders ship.",
-    "year": "2009 – 2026",
+    "description": "In 2009, Lili Fiallo presented an exhibition at Diagonal \\ espacio de arte, Marcela Furlani's Workshop, inspired by the Japanese \"toy art\" movement, where characters made from recycled paper and plastic coexist with paintings, drawings, and altered floppy disks. Within this framework, a Space Invaders piece made on floppy diskettes with synthetic enamel dialogues with Lili's toys placed in video game landscapes. This operation recovers childhood memories linked to digital gaming and brings them to the present as an artistic gesture, where the obsolete floppy disk medium and playful aesthetics intertwine to explore the persistence of technological imagery in contemporary visual culture. The exhibition proposes a space where nostalgia, recycling, and experimentation converge, resignifying materials and languages to project them as contemporary art.",
+    "year": "2009",
     "color": "#E63946",
     "featured": true
   }
