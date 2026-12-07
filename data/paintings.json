@@ -1,5 +1,5 @@
 [
-{
+  {
     "id": 1,
     "title": "Lo que Thays no vio I",
     "year": "2024",
@@ -13,7 +13,7 @@
   },
   {
     "id": 2,
-    "title": "Lo que Thays no vio II", 
+    "title": "Lo que Thays no vio II",
     "year": "2025",
     "medium": "Acrylic on canvas",
     "dimensions": "13 x 18 cm",
@@ -23,9 +23,9 @@
     "seriesId": 1,
     "seriesOrder": 2
   },
-    {
-    "id": 3, 
-    "title": "Lo que Thays no vio III", 
+  {
+    "id": 3,
+    "title": "Lo que Thays no vio III",
     "year": "2025",
     "medium": "Photograph + AI",
     "dimensions": "",
@@ -178,5 +178,29 @@
     "description": "Exterior view of Diagonal / espacio de arte.",
     "seriesId": 3,
     "seriesOrder": 6
+  },
+  {
+    "id": 16,
+    "title": "Floppy Invaders – Prague 2026",
+    "year": "2026",
+    "medium": "Mural intervention: reused 5¼\" floppy disks, acrylic paint and markers",
+    "dimensions": "Variable dimensions, adaptable to the space",
+    "image": "assets/images/acatoy7_large.jpg",
+    "thumbnail": "assets/images/acatoy7_thumb.jpg",
+    "description": "Ephemeral mural intervention at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania. Dozens of obsolete floppy disks, each hand-painted with an original toy-art character, come together on the wall to form a large pixelated ship inspired by Space Invaders, linking contemporary art, technological memory, recycling and digital culture. Project visualization.",
+    "seriesId": 3,
+    "seriesOrder": 7
+  },
+  {
+    "id": 17,
+    "title": "Floppy Invaders – Character",
+    "year": "2026",
+    "medium": "Acrylic and marker on reused 5¼\" floppy disk",
+    "dimensions": "13 x 13 cm",
+    "image": "assets/images/acatoy8_large.jpg",
+    "thumbnail": "assets/images/acatoy8_thumb.jpg",
+    "description": "One of the modules of Floppy Invaders. Each character grows out of the disk's own industrial design: its circular opening, perforations and geometric shapes become the starting point for a unique piece.",
+    "seriesId": 3,
+    "seriesOrder": 8
   }
 ]
