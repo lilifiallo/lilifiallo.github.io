@@ -262,5 +262,17 @@
     "description": "Lili Fiallo beside the Floppy Invaders mural at the Czech Technical University in Prague.",
     "seriesId": 3,
     "seriesOrder": 13
+  },
+  {
+    "id": 23,
+    "title": "Floppy Invaders – The Team",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy14_large.jpg",
+    "thumbnail": "assets/images/acatoy14_thumb.jpg",
+    "description": "Group photo of the team in front of the Floppy Invaders mural in Prague.",
+    "seriesId": 3,
+    "seriesOrder": 14
   }
 ]
