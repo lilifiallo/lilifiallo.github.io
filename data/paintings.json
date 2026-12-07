@@ -226,5 +226,41 @@
     "description": "The artist with one of the hand-painted floppy disks during the opening, next to the installed mural.",
     "seriesId": 3,
     "seriesOrder": 10
+  },
+  {
+    "id": 20,
+    "title": "Floppy Invaders – The Mural",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy11_large.jpg",
+    "thumbnail": "assets/images/acatoy11_thumb.jpg",
+    "description": "The completed floppy-disk invader on the wall during the opening in Prague, with visitors gathered around it.",
+    "seriesId": 3,
+    "seriesOrder": 11
+  },
+  {
+    "id": 21,
+    "title": "Floppy Invaders – Playing the Game",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy12_large.jpg",
+    "thumbnail": "assets/images/acatoy12_thumb.jpg",
+    "description": "A visitor plays an arcade-style video game during the opening, bringing the Space Invaders reference back to play.",
+    "seriesId": 3,
+    "seriesOrder": 12
+  },
+  {
+    "id": 22,
+    "title": "Floppy Invaders – The Artist and the Mural",
+    "year": "2026",
+    "medium": "Exhibition view",
+    "dimensions": "",
+    "image": "assets/images/acatoy13_large.jpg",
+    "thumbnail": "assets/images/acatoy13_thumb.jpg",
+    "description": "Lili Fiallo beside the Floppy Invaders mural at the Czech Technical University in Prague.",
+    "seriesId": 3,
+    "seriesOrder": 13
   }
 ]
