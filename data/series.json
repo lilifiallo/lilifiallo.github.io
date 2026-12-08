@@ -1,5 +1,13 @@
 [
   {
+    "id": 5,
+    "title": "Fader.exe – FLAT Festival 2026",
+    "description": "What happens when the work of Fernando Fader, the great Mendoza painter, is put into execution? Fader.exe starts from that question. The video borrows the extension of executable files to imagine what happens when we open a painting as if it were a program: the image activates, transforms and invites us to look at it again from the present. The video was presented at FLAT – Festival de Arte Latinoamericano, at the MMAMM (Museo Municipal de Arte Moderno de Mendoza), in 2026. It is part of Hackeando a Father, a project selected in 2026 by the virtuality area of the FAD (Faculty of Arts and Design, National University of Cuyo) to create teaching material for the faculty, with professors Olga Campassi, Verónica Aguirre, Marta Paz and Lili Fiallo.",
+    "year": "2026",
+    "color": "#C77D1A",
+    "featured": true
+  },
+  {
     "id": 4,
     "title": "Aca Toy en Praga – Floppy Invaders / Here I Am in Prague",
     "description": "In 2026 Lili Fiallo presented Floppy Invaders at the Czech Technical University in Prague (CTU), curated by Dr. Carlos Catania. The mural intervention reuses obsolete 5¼\" floppy disks, each hand-painted with an original toy-art character born from the disk's own industrial design: its circular opening, perforations and geometric shapes. Installed together on the wall, the disks form a large pixelated ship inspired by Space Invaders. The work revisits the floppy-disk pieces of Aca Toy !!! (2009) and links contemporary art, technological memory, recycling and digital culture, while building a cultural bridge between the National University of Cuyo and Prague.",
