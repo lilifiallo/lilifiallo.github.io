@@ -28,8 +28,19 @@
     "duration": "1:41",
     "video": "https://youtu.be/sNc4YyABWLc",
     "poster": "https://img.youtube.com/vi/sNc4YyABWLc/hqdefault.jpg",
-    "description": "What happens when we open a painting by Fernando Fader as if it were a program? The landscape activates, transforms and invites us to look at it again from the present. Presented at FLAT – Festival de Arte Latinoamericano, MMAMM, Mendoza, 2026.",
+    "description": "What happens when we open a painting by Fernando Fader as if it were a program? The landscape activates, transforms and invites us to look at it again from the present. Presented in Futuridades, FLAT – Festival Latinoamericano de Arte y Tecnología, MMAMM, Mendoza, 2026.",
     "seriesId": 5,
     "seriesOrder": 1
+  },
+  {
+    "id": 4,
+    "title": "Fader.exe – In the Exhibition",
+    "year": "2026",
+    "duration": "0:14",
+    "video": "assets/videos/fader_flat_sala.mp4",
+    "poster": "assets/images/fader_flat_sala_poster.jpg",
+    "description": "A walk through the Futuridades exhibition at the MMAMM, with Fader.exe on screen.",
+    "seriesId": 5,
+    "seriesOrder": 5
   }
 ]
