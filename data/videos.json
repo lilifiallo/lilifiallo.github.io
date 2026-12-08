@@ -20,5 +20,16 @@
     "description": "Video generados a partir de prompts realizados por distintos artistas describiendo sus obras y siendo reinterpretados por los algoritmos.",
     "seriesId": 2,
     "seriesOrder": 1
+  },
+  {
+    "id": 3,
+    "title": "Fader.exe – El paisaje como materia viva",
+    "year": "2026",
+    "duration": "1:41",
+    "video": "https://youtu.be/sNc4YyABWLc",
+    "poster": "https://img.youtube.com/vi/sNc4YyABWLc/hqdefault.jpg",
+    "description": "What happens when we open a painting by Fernando Fader as if it were a program? The landscape activates, transforms and invites us to look at it again from the present. Presented at FLAT – Festival de Arte Latinoamericano, MMAMM, Mendoza, 2026.",
+    "seriesId": 5,
+    "seriesOrder": 1
   }
 ]
