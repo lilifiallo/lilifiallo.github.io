@@ -743,3 +743,65 @@ main {
     transition: none !important;
   }
 }
+
+/* ---------- Interactive hero (home) ---------- */
+
+.hero-interactive {
+  position: relative;
+  max-width: none;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-top: -80px;
+  padding: 120px max(24px, calc(50vw - 576px)) 80px;
+  min-height: 78vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  touch-action: pan-y;
+  cursor: crosshair;
+}
+
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-interactive > *:not(.hero-canvas) {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-interactive h1,
+.hero-interactive p {
+  text-shadow: 0 0 24px var(--bg), 0 0 8px var(--bg);
+}
+
+.hero-interactive p::after {
+  content: '\A\A[ move · touch · click the pixels ]';
+  white-space: pre;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+}
+
+@media (max-width: 768px) {
+  .hero-interactive {
+    margin-top: -50px;
+    padding: 80px 24px 50px;
+    min-height: 70vh;
+  }
+}
+
+.hero-interactive::before {
+  position: relative;
+  z-index: 1;
+}
+
+html, body {
+  overflow-x: hidden;
+}
