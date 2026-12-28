@@ -843,7 +843,7 @@ html, body {
 
 .game-frame {
   display: block;
-  height: min(760px, calc(100vh - 140px));
+  height: min(760px, calc(100vh - 180px));
   aspect-ratio: 9 / 19;
   border: 1px solid var(--line);
   background: #000;
@@ -856,7 +856,7 @@ html, body {
   }
 
   .game-frame {
-    height: min(760px, 85vh);
+    height: min(760px, 78vh);
     max-width: 100%;
     margin: 0 auto;
   }
