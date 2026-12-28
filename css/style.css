@@ -805,3 +805,59 @@ main {
 html, body {
   overflow-x: hidden;
 }
+
+/* ---------- Game ---------- */
+
+.game-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 60px;
+  align-items: center;
+}
+
+.game-intro {
+  margin-bottom: 0;
+}
+
+.hero .game-help {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--accent-2);
+  margin: 20px 0 28px;
+}
+
+.game-fullscreen {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 1px solid var(--accent);
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.game-fullscreen:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.game-frame {
+  display: block;
+  height: min(760px, calc(100vh - 140px));
+  aspect-ratio: 9 / 19;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+@media (max-width: 900px) {
+  .game-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .game-frame {
+    height: min(760px, 85vh);
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
