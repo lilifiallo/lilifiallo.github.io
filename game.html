@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
     <header>
@@ -33,16 +33,16 @@
         </div>
     </header>
 
-    <main>
-        <div class="container game-layout">
+    <main class="game-main">
+        <iframe class="game-frame" src="games/pintar-o-morir/" title="Pintar o Morir, a game by Lili Fiallo" allow="autoplay; fullscreen"></iframe>
+
+        <div class="container">
             <section class="hero game-intro">
                 <h1>Pintar o Morir</h1>
                 <p>Paint or die: a pixel-art game set in the streets of Mendoza. Run under the trees, jump the acequias, collect spray cans and fill a giant wall with color.</p>
                 <p class="game-help">Tap, click or press space to jump. At the wall, drag to paint.</p>
                 <a class="game-fullscreen" href="games/pintar-o-morir/">Play full screen</a>
             </section>
-
-            <iframe class="game-frame" src="games/pintar-o-morir/" title="Pintar o Morir, a game by Lili Fiallo" allow="autoplay; fullscreen"></iframe>
         </div>
     </main>
 </body>
